@@ -59,7 +59,7 @@
     "mongodb": "^3.6.2",
     "reflect-metadata": "^0.1.13",
     "typedi": "^0.8.0",
-    "typeorm": "^0.2.26",
+    "typeorm": "^0.3.26",
     "typeorm-typedi-extensions": "^0.2.3",
     "winston": "^3.3.3"
   },
